@@ -31,6 +31,15 @@ export function createApp(options = {}) {
     }
     const app = express();
     app.set('trust proxy', 1);
+    app.use((req, _res, next) => {
+        if (req.url.includes('//')) {
+            const qIdx = req.url.indexOf('?');
+            const pathname = qIdx === -1 ? req.url : req.url.slice(0, qIdx);
+            const query = qIdx === -1 ? '' : req.url.slice(qIdx);
+            req.url = `${pathname.replace(/\/{2,}/g, '/')}${query}`;
+        }
+        next();
+    });
     const httpServer = http.createServer(app);
     const hub = createSocketServer(httpServer, db, jwtSecret, corsOrigin);
     const requireAuth = createAuthMiddleware(db, jwtSecret);

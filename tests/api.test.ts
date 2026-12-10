@@ -69,6 +69,10 @@ describe('Ember Dating App API Integration', () => {
     assert.equal(health.data.ok, true);
     assert.equal(health.data.db, 'connected');
 
+    const doubleSlashHealth = await apiJson(baseUrl, '//api/health');
+    assert.equal(doubleSlashHealth.status, 200);
+    assert.equal(doubleSlashHealth.data.ok, true);
+
     const notFound = await apiJson(baseUrl, '/api/unknown-endpoint');
     assert.equal(notFound.status, 404);
     assert.equal(notFound.data.error, 'API endpoint not found');
