@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b1d2a" />
+      <stop offset="100%" stop-color="#6b2d43" />
+    </linearGradient>
+    <radialGradient id="glow" cx="75%" cy="25%" r="60%">
+      <stop offset="0%" stop-color="#fb923c" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#fb923c" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#g)" />
+  <rect width="600" height="800" fill="url(#glow)" />
+  <circle cx="480" cy="150" r="140" fill="#fb923c" fill-opacity="0.16" />
+  <circle cx="110" cy="650" r="170" fill="#ffffff" fill-opacity="0.06" />
+  <rect x="44" y="56" width="160" height="42" rx="21" fill="#ffffff" fill-opacity="0.16" />
+  <text x="124" y="83" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="600" fill="#ffffff">CITY EXPLORER</text>
+  <rect x="44" y="520" width="512" height="220" rx="28" fill="#0d0e12" fill-opacity="0.45" />
+  <text x="76" y="592" font-family="system-ui, -apple-system, sans-serif" font-size="34" font-weight="700" fill="#ffffff">Sunlit Heritage Walks</text>
+  <text x="76" y="646" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="400" fill="#e5e7eb">Kala Ghoda galleries &amp; iced oat lattes</text>
+  <line x1="76" y1="684" x2="220" y2="684" stroke="#fb923c" stroke-width="4" stroke-linecap="round" />
+</svg>
